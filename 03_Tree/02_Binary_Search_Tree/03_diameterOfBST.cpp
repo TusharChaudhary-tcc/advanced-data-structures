@@ -47,6 +47,8 @@ int height(node* root){
 
 // Program to find the diameter of the Binary Tree (distance between the farthest node)
 // To find diameter of BST = (Height of left-subtree + heigt of right-subtree)
+// Diameter may pass through the root, lie completely in the left subtree, or lie completely in the right subtree. That's why we use max().
+
 int diameter(node* P){
     if(P==NULL){
         return 0;
