@@ -116,10 +116,10 @@ bool isStrictly(node* root){
         return true;
     }
     if(root->left!=NULL && root->right!=NULL){
-        return false;
+        return isStrictly(root->left) && isStrictly(root->right);
     }
 
-    return isStrictly(root->left) && isStrictly(root->right);
+    return false;
 }
 
 int main(){
